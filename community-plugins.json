@@ -31982,4 +31982,11 @@
     "description": "This plugin has not been manually reviewed by Obsidian staff. Render markdown-backed Kanban boards in Obsidian with a React UI.",
     "repo": "marcelrsoub/react-kanban"
   }
+  {
+  "id": "obsidian-smart-searcher",
+  "name": "Smart Searcher by SBMatthew & Antigravity 2.0",
+  "author": "SBMatthew & Antigravity",
+  "description": "Local semantic vector search using Ollama embeddings and Cosine Similarity.",
+  "repo": "SBMatthew/obsidian-smart-searcher"
+  }
 ]
